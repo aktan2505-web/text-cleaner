@@ -1,6 +1,6 @@
 # Text Cleaner
 
-A small, dependency-free Python command-line tool that removes unnecessary whitespace from plain-text input.
+A small, dependency-free Python tool for removing unnecessary whitespace from plain text. Use it from the command line or through a simple desktop interface.
 
 ## Features
 
@@ -8,37 +8,48 @@ A small, dependency-free Python command-line tool that removes unnecessary white
 - Removes leading and trailing whitespace from each line.
 - Reduces consecutive blank lines to one.
 - Normalizes Windows, macOS, and Unix line endings.
-- Reads from a UTF-8 text file or standard input.
-- Writes to the terminal or an output file.
+- Includes a desktop interface with **Clean text**, **Copy**, and **Clear** actions.
+- Shows a live character count in the desktop interface.
 - Uses only the Python standard library.
 
 ## Requirements
 
 - Python 3.8 or newer
+- Tkinter (usually included with standard Python installations)
 
 No third-party packages are required.
 
-## Usage
+## Desktop app
 
-### Clean a file and print the result
+Run:
+
+```bash
+python app.py
+```
+
+Paste or type text into the large text area, then choose **Clean text**. Use **Copy** to copy the result or **Clear** to empty the editor.
+
+## Command-line usage
+
+Clean a file and print the result:
 
 ```bash
 python cleaner.py input.txt
 ```
 
-### Save the cleaned text to another file
+Save the cleaned text to another file:
 
 ```bash
 python cleaner.py input.txt --output cleaned.txt
 ```
 
-### Read text from standard input
+Read from standard input:
 
 ```bash
 cat input.txt | python cleaner.py
 ```
 
-You can also run the script without an input filename and paste text into the terminal. Press `Ctrl+D` (macOS/Linux) or `Ctrl+Z`, then `Enter` (Windows) to finish input.
+You can also run `python cleaner.py` and paste text into the terminal. Press `Ctrl+D` (macOS/Linux) or `Ctrl+Z`, then `Enter` (Windows) to finish input.
 
 ## Example
 
@@ -61,7 +72,7 @@ This is another line.
 
 ## Error handling
 
-If an input or output file cannot be accessed, the program prints an error message to standard error and exits with a non-zero status.
+If an input or output file cannot be accessed, the command-line tool prints an error message to standard error and exits with a non-zero status.
 
 ## License
 
