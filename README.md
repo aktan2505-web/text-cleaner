@@ -117,6 +117,8 @@ This is a line.
 This is another line.
 ```
 
+Text Cleaner only normalizes whitespace. It does not change wording, spelling, punctuation, or grammar.
+
 ## Tests
 
 Run the automated unit tests with:
