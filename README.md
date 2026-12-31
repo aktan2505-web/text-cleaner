@@ -1,5 +1,7 @@
 # Text Cleaner
 
+[![Python checks](https://github.com/aktan2505-web/text-cleaner/actions/workflows/python.yml/badge.svg)](https://github.com/aktan2505-web/text-cleaner/actions/workflows/python.yml)
+
 A small, dependency-free Python tool for removing unnecessary whitespace from plain text. Use it from the command line or through a simple desktop interface.
 
 ## Features
@@ -69,6 +71,20 @@ This is a line.
 
 This is another line.
 ```
+
+## Tests
+
+Run the automated unit tests with:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The GitHub Actions workflow runs the unit tests and checks Python syntax on pushes and pull requests to the `main` branch.
+
+## Contributing
+
+Bug reports, ideas, and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a change.
 
 ## Error handling
 
