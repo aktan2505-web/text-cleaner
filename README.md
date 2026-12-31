@@ -21,6 +21,39 @@ A small, dependency-free Python tool for removing unnecessary whitespace from pl
 
 No third-party packages are required.
 
+## Installation
+
+Install Text Cleaner from the repository:
+
+```bash
+python -m pip install .
+```
+
+After installation, clean text from the command line:
+
+```bash
+text-cleaner input.txt
+text-cleaner input.txt --output cleaned.txt
+cat input.txt | text-cleaner
+```
+
+To launch the desktop interface:
+
+```bash
+text-cleaner-gui
+```
+
+The desktop command requires Tkinter, which is included with many Python installations. If your system does not include Tkinter, install the matching system package for your Python version.
+
+To build distribution files locally:
+
+```bash
+python -m pip install build
+python -m build
+```
+
+This creates a source archive and a wheel in the `dist/` directory.
+
 ## Desktop app
 
 Run:
