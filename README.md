@@ -23,11 +23,23 @@ No third-party packages are required.
 
 ## Installation
 
-Install Text Cleaner from the repository:
+### Install from GitHub
+
+Make sure Python 3.8 or newer and Git are installed. Then run:
 
 ```bash
+git clone https://github.com/aktan2505-web/text-cleaner.git
+cd text-cleaner
 python -m pip install .
 ```
+
+You can also install the published `v0.1.0` release directly with pip:
+
+```bash
+python -m pip install "git+https://github.com/aktan2505-web/text-cleaner.git@v0.1.0"
+```
+
+The direct GitHub installation requires Git to be available on your system.
 
 After installation, clean text from the command line:
 
