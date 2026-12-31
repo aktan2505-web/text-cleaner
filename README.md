@@ -80,7 +80,7 @@ Run the automated unit tests with:
 python -m unittest discover -s tests -v
 ```
 
-The GitHub Actions workflow runs the unit tests and checks Python syntax on pushes and pull requests to the `main` branch.
+The test suite covers text-cleaning behavior and command-line input/output. GitHub Actions runs the tests and checks Python syntax on Python 3.8, 3.10, and 3.12 for pushes and pull requests to the `main` branch.
 
 ## Contributing
 
